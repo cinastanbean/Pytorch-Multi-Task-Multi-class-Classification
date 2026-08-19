@@ -66,7 +66,7 @@ MTMC自动解析任务获取类别标签、自适应样本均衡、模型训练�
 Step 1. 修改```/src/bash_trainval_mtmc_resnet18_ft.sh```文件确认数据地址，模型参数训练参数等。
 
 ```
-DATA=../data/pants
+DATA=../data
 MAX_BASE_NUMBER=5000
 
 ARC=resnet18
